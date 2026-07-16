@@ -155,29 +155,6 @@ The Streamlit application allows users to:
 
 ---
 
-## 🏠 Home Page
-
-<p align="center">
-<img src="images/home_page.png" width="900">
-</p>
-
----
-
-## 🚚 Freight Cost Prediction
-
-<p align="center">
-<img src="images/freight_prediction.png" width="900">
-</p>
-
----
-
-## 🚩 Invoice Risk Flagging
-
-<p align="center">
-<img src="images/invoice_flagging.png" width="900">
-</p>
-
----
 
 <h2><a id="project-structure"></a>📂 Project Structure</h2>
 
@@ -228,11 +205,8 @@ invoice-risk-detection-freight-cost-prediction/
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/invoice-risk-detection-freight-cost-prediction.git
-
-cd invoice-risk-detection-freight-cost-prediction
+git clone https://github.com/dhananjay-86/Invoice-risk-Detection-Freight-Cost-Prediction.git
 ```
-
 ---
 
 ### 2️⃣ Create Virtual Environment
