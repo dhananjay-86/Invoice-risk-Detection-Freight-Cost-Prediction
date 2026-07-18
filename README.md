@@ -273,5 +273,8 @@ streamlit run app.py
 
 📧 Email: katremonu86@gmail.com
 
+💼 LinkedIn: https://www.linkedin.com/in/dhananjay-katre-0418b63a2/
+
+
 ---
 
